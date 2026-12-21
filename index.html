@@ -75,14 +75,20 @@
       .time-step p { margin-top:7px; color:#dec4a1; font-size:14px; line-height:1.6; }
       .highlights { background:#ead4a7; }
       .feast-menu { background:#f7ecd5; }
+      .menu-layout { display:grid; grid-template-columns:minmax(0, .8fr) minmax(0, 1.2fr); gap:32px; align-items:start; margin-top:34px; }
       .menu-photo { display:block; width:100%; height:auto; }
-      .menu-photo { margin-top:34px; border:6px solid #f9f0dd; box-shadow:0 12px 30px rgba(75,30,16,.15); }
-      .menu-readable { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 42px; margin:28px 0 0; padding:12px 32px; background:#fff8ea; border:1px solid #dbc496; }
-      .menu-readable li { list-style:none; min-width:0; padding:20px 0; border-bottom:1px solid #eadbc2; color:#84231c; font:700 21px/1.5 "Noto Serif SC",serif; }
+      .menu-photo { border:6px solid #f9f0dd; box-shadow:0 12px 30px rgba(75,30,16,.15); }
+      .menu-readable { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; margin:0; padding:12px 24px; background:#fff8ea; border:1px solid #dbc496; }
+      .menu-readable li { list-style:none; min-width:0; padding:20px 0; border-bottom:1px solid #eadbc2; color:#84231c; font:700 18px/1.5 "Noto Serif SC",serif; }
       .menu-readable li:nth-last-child(-n+2) { border-bottom:0; }
       .menu-readable span { display:block; margin-top:5px; color:#6f5645; font:400 14px/1.6 "Noto Sans SC",sans-serif; }
+      @media (min-width:781px) and (max-width:1050px) {
+        .menu-readable { grid-template-columns:1fr; }
+        .menu-readable li:nth-last-child(2) { border-bottom:1px solid #eadbc2; }
+      }
       @media (max-width:780px) {
-        .menu-readable { grid-template-columns:1fr; gap:0; margin-top:24px; padding:8px 20px; }
+        .menu-layout { grid-template-columns:1fr; gap:24px; }
+        .menu-readable { grid-template-columns:1fr; gap:0; margin:0; padding:8px 20px; }
         .menu-readable li { padding:15px 0; font-size:18px; }
         .menu-readable li:nth-last-child(2) { border-bottom:1px solid #eadbc2; }
         .menu-readable li:last-child { border-bottom:0; }
@@ -147,6 +153,7 @@
 
       <section class="feast-menu" aria-labelledby="feast-menu-title"><div class="section">
         <div class="section-kicker">LUNAR NEW YEAR HARVEST FEAST</div><h2 id="feast-menu-title">聚苑贺岁丰收宴菜单</h2>
+        <div class="menu-layout">
         <img class="menu-photo" src="feast-dishes.jpg" alt="聚苑贺岁丰收宴菜品合照" loading="lazy" />
         <ul class="menu-readable" aria-label="丰收宴菜单">
           <li>聚苑生果招牌銀針魚撈生<span>Signature Silver Fish with Fruits Yee Sang</span></li>
@@ -158,6 +165,7 @@
           <li>冰鎮彩虹雪燕醒獅匯<span>Chilled Rainbow Bird's Nest with "Chinese Stone Lion" Pudding</span></li>
           <li>芝麻煎堆花生年糕球<span>Crispy Sesame Ball</span></li>
         </ul>
+        </div>
       </div></section>
 
       <section class="highlights"><div class="section"><div class="section-kicker">PART 02 · THE HIGHLIGHTS</div><h2>晚宴亮点</h2><p class="lead">不只是吃一顿饭，而是为新年好好聚一次。</p><div class="highlight-grid">
