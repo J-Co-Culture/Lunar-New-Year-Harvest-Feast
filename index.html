@@ -77,7 +77,8 @@
       .feast-menu { background:#f7ecd5; }
       .menu-photo, .menu-art { display:block; width:100%; height:auto; }
       .menu-photo { margin-top:34px; border:6px solid #f9f0dd; box-shadow:0 12px 30px rgba(75,30,16,.15); }
-      .menu-art { margin-top:24px; border:1px solid #dbc496; }
+      .menu-art-frame { position:relative; margin-top:24px; border:1px solid #dbc496; overflow:hidden; }
+      .menu-art-frame::after { content:""; position:absolute; top:0; right:0; width:17%; height:30%; background:url("feast-menu.jpg") left top / 588.235% auto no-repeat; -webkit-mask-image:linear-gradient(to right,transparent,black 12%),linear-gradient(to bottom,black 86%,transparent); -webkit-mask-composite:source-in; mask-image:linear-gradient(to right,transparent,black 12%),linear-gradient(to bottom,black 86%,transparent); mask-composite:intersect; pointer-events:none; }
       .menu-readable { display:none; }
       @media (max-width:780px) {
         .menu-readable { display:grid; grid-template-columns:1fr; gap:0; margin-top:24px; padding:8px 20px; background:#fff8ea; border:1px solid #dbc496; }
@@ -145,7 +146,7 @@
       <section class="feast-menu" aria-labelledby="feast-menu-title"><div class="section">
         <div class="section-kicker">LUNAR NEW YEAR HARVEST FEAST</div><h2 id="feast-menu-title">聚苑贺岁丰收宴菜单</h2>
         <img class="menu-photo" src="feast-dishes.jpg" alt="聚苑贺岁丰收宴菜品合照" loading="lazy" />
-        <img class="menu-art" src="feast-menu.jpg" alt="聚苑贺岁丰收宴中英文菜单" loading="lazy" />
+        <div class="menu-art-frame"><img class="menu-art" src="feast-menu.jpg" alt="聚苑贺岁丰收宴中英文菜单" loading="lazy" /></div>
         <ul class="menu-readable" aria-label="丰收宴菜单">
           <li>聚苑生果招牌銀針魚撈生<span>Signature Silver Fish with Fruits Yee Sang</span></li>
           <li>青橄欖花膠清燉雞豆花湯<span>Double-boiled Minced Chicken Soup with Green Olive &amp; Fish Maw</span></li>
