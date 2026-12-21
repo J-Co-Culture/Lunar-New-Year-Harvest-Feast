@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="聚苑酒家《时代》庆团圆贺岁丰收宴活动详情。" />
+    <title>《聚苑・时代》庆团圆贺岁丰收宴</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+      :root { --ink:#32190f; --red:#8f241e; --red2:#bc4130; --gold:#c89b50; --cream:#f4e8cf; --paper:#f9f4e7; --line:rgba(79,42,20,.22); }
+      * { box-sizing:border-box; }
+      html { scroll-behavior:smooth; }
+      body { margin:0; color:var(--ink); background:var(--paper); font-family:"Noto Sans SC",sans-serif; }
+      .hero { min-height:720px; position:relative; overflow:hidden; color:#fff6e0; background:#4b2116 url("hero-brand.jpg") center top/cover no-repeat; isolation:isolate; }
+      .hero::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(33,14,10,.91),rgba(46,20,13,.61) 56%,rgba(31,14,10,.24)); }
+      .hero::after { content:""; position:absolute; inset:14px; border:1px solid rgba(239,198,115,.7); pointer-events:none; }
+      .nav, .hero-inner, .section, .footer { width:min(1130px,calc(100% - 40px)); margin:auto; }
+      .nav { height:78px; display:flex; align-items:center; justify-content:space-between; font-size:13px; letter-spacing:.14em; }
+      .brand { font-family:"Noto Serif SC",serif; font-weight:900; font-size:20px; letter-spacing:.06em; }
+      .nav a, .cta { color:inherit; text-decoration:none; }
+      .nav a { border-bottom:1px solid rgba(255,255,255,.7); padding-bottom:3px; }
+      .hero-inner { min-height:720px; display:flex; align-items:center; padding:250px 0 90px; }
+      .eyebrow { color:#edc779; letter-spacing:.17em; font:500 12px "DM Mono",monospace; text-transform:uppercase; }
+      h1,h2,h3,p { margin:0; }
+      h1 { max-width:700px; margin:15px 0 20px; font:900 clamp(43px,7vw,82px)/1.1 "Noto Serif SC",serif; letter-spacing:.03em; text-wrap:balance; }
+      .hero p { max-width:530px; font-size:17px; line-height:1.9; color:#f5dfb4; }
+      .hero-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:34px; }
+      .cta { display:inline-block; padding:14px 22px; border:1px solid #e4b95f; font-weight:700; background:var(--red2); box-shadow:5px 5px 0 rgba(0,0,0,.18); }
+      .cta.alt { background:transparent; }
+      .ticket { position:absolute; width:min(400px,31vw); right:5%; bottom:64px; padding:10px 10px 16px; background:#f5dfae; color:var(--red); box-shadow:13px 16px 31px rgba(0,0,0,.36); transform:rotate(3deg); }
+      .ticket::before { content:""; position:absolute; inset:-6px; z-index:-1; border:1px solid #e9c56f; transform:rotate(-2.4deg); }
+      .ticket img { width:100%; aspect-ratio:1.57; display:block; object-fit:cover; object-position:52% 35%; border:1px solid rgba(112,42,22,.5); clip-path:polygon(0 4%,2% 0,98% 0,100% 4%,100% 96%,98% 100%,2% 100%,0 96%); }
+      .ticket small { display:block; padding:10px 4px 0; letter-spacing:.12em; font:500 10px "DM Mono",monospace; }
+      .launch { padding:0 0 10px; background:#f2e2bf; }
+      .launch-card { position:relative; top:-46px; display:grid; grid-template-columns:.83fr 1.17fr; gap:18px; }
+      .launch-panel { min-height:294px; padding:33px 35px; }
+      .live-panel { position:relative; overflow:hidden; background:#9b261f; color:#fff5dc; box-shadow:7px 8px 0 #c79a52; }
+      .live-panel::after { content:"LIVE"; position:absolute; right:-16px; bottom:-49px; color:rgba(255,255,255,.06); font:900 120px "DM Mono",monospace; letter-spacing:-.1em; }
+      .feast-panel { position:relative; overflow:hidden; background:#f5e5bf; color:var(--ink); border:1px solid #bd8740; box-shadow:7px 8px 0 #9b261f; }
+      .feast-panel::after { content:"60"; position:absolute; right:-4px; top:-52px; color:rgba(139,33,29,.06); font:900 210px "Noto Serif SC",serif; line-height:1; }
+      .live-panel .section-kicker { color:#f2c66e; }
+      .feast-panel .section-kicker { color:#9b261f; }
+      .launch h2 { margin-top:6px; font-size:clamp(28px,3.2vw,40px); }
+      .launch-copy p { position:relative; z-index:1; margin-top:12px; max-width:470px; color:#f4dcc0; line-height:1.7; }
+      .sale-details { position:relative; z-index:1; align-self:center; }
+      .live-banner { position:relative; z-index:1; margin-top:31px; padding:17px; border:1px solid #f5cb72; background:linear-gradient(100deg,#c84b35,#8f211d); box-shadow:5px 5px 0 rgba(42,10,8,.32); }
+      .live-label { display:block; color:#ffe39b; font:500 11px "DM Mono",monospace; letter-spacing:.12em; }
+      .live-time { display:block; margin-top:4px; color:#fff7e5; font:800 clamp(22px,2.3vw,33px)/1.12 "Noto Serif SC",serif; }
+      .live-time em { display:block; margin-top:5px; color:#ffd271; font-size:.72em; font-style:normal; }
+      .date-options { position:relative; z-index:1; display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:22px; }
+      .date-option { padding:15px 8px; border:1px solid #bd8740; text-align:center; background:#fff6e1; }
+      .date-option strong { display:block; color:#9b261f; font:700 25px "Noto Serif SC",serif; line-height:1; }
+      .date-option span { display:block; margin-top:7px; color:#795b40; font:500 11px "DM Mono",monospace; }
+      .limited { position:relative; z-index:1; display:inline-block; margin-top:17px; padding:7px 10px; border:1px solid #b37a36; color:#8b241f; background:rgba(255,255,255,.42); font:500 11px "DM Mono",monospace; letter-spacing:.08em; }
+      .intro { padding:102px 0; background:radial-gradient(circle at 10% 10%,#fff9ea 0,transparent 34%),var(--paper); }
+      .section { padding:95px 0; }
+      .section-kicker { color:var(--red2); font:500 12px "DM Mono",monospace; letter-spacing:.15em; }
+      h2 { margin-top:10px; font:900 clamp(30px,4vw,48px)/1.25 "Noto Serif SC",serif; letter-spacing:.04em; }
+      .lead { margin-top:16px; max-width:650px; color:#705846; line-height:1.8; }
+      .value-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; margin-top:45px; border:1px solid var(--line); background:var(--line); }
+      .value { background:var(--paper); padding:34px; }
+      .value strong { display:block; color:var(--red); font:900 34px "Noto Serif SC",serif; }
+      .value span { display:block; margin-top:8px; font-weight:700; }
+      .value p { margin-top:5px; color:#806b58; font-size:14px; }
+      .program { background:#341811; color:#fff3db; position:relative; overflow:hidden; }
+      .program::before { content:"聚苑"; position:absolute; right:-12px; top:-70px; color:rgba(255,255,255,.035); font:900 260px "Noto Serif SC",serif; }
+      .program .section-kicker { color:#f0c66e; }
+      .program .lead { color:#e2c9a5; }
+      .timeline { position:relative; display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:58px; }
+      .timeline::before { content:""; position:absolute; height:1px; left:7%; right:7%; top:29px; background:#ba8347; }
+      .time-step { position:relative; z-index:1; }
+      .time { width:60px; height:60px; display:grid; place-items:center; border-radius:50%; background:#b83d2d; border:6px solid #341811; color:#ffe8b1; font:500 10px "DM Mono",monospace; }
+      .time-step h3 { margin-top:19px; color:#ffe6a8; font:700 19px "Noto Serif SC",serif; }
+      .time-step p { margin-top:7px; color:#dec4a1; font-size:14px; line-height:1.6; }
+      .highlights { background:#ead4a7; }
+      .highlight-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:45px; }
+      .highlight { min-height:230px; padding:24px; border:1px solid rgba(92,40,20,.4); background:#f9efd9; display:flex; flex-direction:column; justify-content:space-between; box-shadow:5px 5px 0 #b88445; }
+      .highlight .num { color:var(--red2); font:500 12px "DM Mono",monospace; }
+      .highlight .symbol { font-size:43px; line-height:1; filter:sepia(1); }
+      .highlight h3 { margin-top:16px; font:800 22px/1.45 "Noto Serif SC",serif; }
+      .highlight p { margin-top:7px; font-size:14px; line-height:1.7; color:#715640; }
+      .terms { padding-bottom:105px; }
+      .term-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:24px; margin-top:47px; }
+      .term { border-top:5px solid var(--red); background:white; padding:31px; box-shadow:0 12px 38px rgba(72,34,16,.1); }
+      .term.wide { grid-column:span 2; border-top-color:#bf8c43; }
+      .term-head { display:flex; gap:15px; align-items:flex-start; }
+      .term-icon { flex:0 0 46px; height:46px; display:grid; place-items:center; border-radius:50%; background:#f5e5c5; color:var(--red); font-size:22px; }
+      .term h3 { color:var(--red); font:800 24px "Noto Serif SC",serif; }
+      .term ul { margin:22px 0 0; padding:0; list-style:none; }
+      .term li { position:relative; padding:12px 0 12px 25px; border-top:1px solid #eadfce; line-height:1.68; font-size:14px; }
+      .term li::before { content:""; position:absolute; width:7px; height:7px; left:4px; top:21px; border-radius:50%; background:#bd3e30; }
+      .en { display:block; margin-top:4px; color:#8a7461; font:400 12px/1.62 "Noto Sans SC",sans-serif; }
+      .term-title-en { display:block; margin-top:3px; color:#9b7550; font:500 11px/1.4 "DM Mono",monospace; letter-spacing:.04em; }
+      .note { margin-top:28px; padding:18px 21px; border-left:4px solid var(--gold); color:#745d45; background:#fff8e8; line-height:1.75; font-size:14px; }
+      .footer { padding:44px 0 65px; text-align:center; border-top:1px solid var(--line); color:#765f4d; font-size:13px; }
+      @media (max-width:780px) { .hero{min-height:710px}.ticket{width:260px;right:6%;bottom:42px}.nav,.hero-inner,.section,.footer{width:min(100% - 32px,1130px)}.nav a{display:none}.hero-inner{min-height:625px;padding:165px 0 100px}.launch-card{grid-template-columns:1fr}.launch-panel{min-height:auto;padding:29px 24px}.sale-details{max-width:520px}.value-grid,.term-grid{grid-template-columns:1fr}.term.wide{grid-column:auto}.timeline,.highlight-grid{grid-template-columns:1fr 1fr}.timeline::before{display:none}.time-step{display:grid;grid-template-columns:68px 1fr;column-gap:14px}.time{grid-row:span 2}.time-step h3{margin:2px 0 0}.time-step p{margin:5px 0 20px}.highlight{min-height:210px} }
+      @media (max-width:480px) { .ticket{width:220px;right:3%;bottom:28px}.hero-inner{padding-bottom:285px}.date-options{grid-template-columns:1fr}.timeline,.highlight-grid{grid-template-columns:1fr}.hero::after{inset:9px}.value{padding:26px}.section{padding:70px 0} }
+    </style>
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="nav"><div class="brand">聚苑酒家</div><a href="#details">活动详情 · Event Details</a></nav>
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">LUNAR NEW YEAR HARVEST FEAST</div>
+          <h1>《聚苑・时代》<br />庆团圆贺岁丰收宴</h1>
+          <p>一桌团圆宴，一场贺岁电影抢先特映。与亲朋好友在 JU Banquet &amp; Restaurant 聚苑酒家，共赴热闹、丰盛又难忘的一晚。</p>
+          <div class="hero-actions"><a class="cta" href="#details">探索活动详情</a><a class="cta alt" href="#terms">查看重点条款</a></div>
+        </div>
+      </div>
+      <div class="ticket"><img src="feast-cast.jpg" alt="《聚苑・时代》演员与丰收宴主视觉" /><small>CAST · FEAST · CELEBRATE TOGETHER</small></div>
+    </header>
+
+    <main>
+      <section class="launch" aria-label="TikTok Shop 首卖"><div class="section"><div class="launch-card"><section class="launch-panel live-panel" aria-label="TikTok Shop 直播抢购"><div class="section-kicker">PART 01 · TIKTOK SHOP LIVE</div><h2>TikTok Shop<br />首卖直播</h2><p>锁定直播，抢先购入《聚苑・时代》庆团圆贺岁丰收宴。</p><div class="live-banner"><span class="live-label">直播抢购日期及时间</span><span class="live-time">23 DEC 2026 <em>· WED · 8–10 PM</em></span></div></section><section class="launch-panel feast-panel" aria-label="丰收宴日期"><div class="section-kicker">PART 02 · HARVEST FEAST DATES</div><h2>《聚苑・时代》<br />丰收宴日期</h2><div class="date-options"><div class="date-option"><strong>13</strong><span>JAN 2027 · WED</span></div><div class="date-option"><strong>25</strong><span>JAN 2027 · MON</span></div><div class="date-option"><strong>27</strong><span>JAN 2027 · WED</span></div></div><span class="limited">每日限量 60 桌 · LIMITED TO 60 TABLES DAILY</span></section></div></div></section>
+      <section class="intro" id="details"><div class="section">
+        <div class="section-kicker">THE VOUCHER</div><h2>一张 Voucher，成就一晚完整团圆</h2><p class="lead">每张票券为一桌 10 人而设，晚宴后衔接贺岁电影抢先特映。无需在不同平台分别安排，大家一起吃、一起看、一起庆祝。</p>
+        <div class="value-grid"><div class="value"><strong>10 位</strong><span>贺岁丰收宴</span><p>价值 RM2,988 的 10 人份晚宴体验</p></div><div class="value"><strong>10 张</strong><span>电影抢先特映戏票</span><p>价值 RM500，活动当天现场派发</p></div></div>
+      </div></section>
+
+      <section class="program"><div class="section"><div class="section-kicker">PART 01 · EVENT FLOW</div><h2>活动流程</h2><p class="lead">从签到、开席到观影，所有精彩时刻已为你排好。</p><div class="timeline">
+        <article class="time-step"><div class="time">18:00</div><h3>签到入场</h3><p>餐厅开放，宾客陆续入席。</p></article>
+        <article class="time-step"><div class="time">18:30</div><h3>晚宴开席</h3><p>贺岁丰收宴准时开始。</p></article>
+        <article class="time-step"><div class="time">21:00</div><h3>移步影厅</h3><p>晚宴结束后，请自行前往指定影厅。</p></article>
+        <article class="time-step"><div class="time">21:40</div><h3>电影开场</h3><p>《时代》贺岁电影抢先特映准时放映。</p></article>
+      </div></div></section>
+
+      <section class="highlights"><div class="section"><div class="section-kicker">PART 02 · THE HIGHLIGHTS</div><h2>晚宴亮点</h2><p class="lead">不只是吃一顿饭，而是为新年好好聚一次。</p><div class="highlight-grid">
+        <article class="highlight"><div class="num">01 / 04</div><div><div class="symbol">✦</div><h3>有奖游戏<br />幸运抽奖</h3><p>总值 RM8,888，惊喜贯穿整晚。</p></div></article>
+        <article class="highlight"><div class="num">02 / 04</div><div><div class="symbol">♛</div><h3>林德荣大哥<br />亲自主持</h3><p>用熟悉的笑声与节奏，带动全场。</p></div></article>
+        <article class="highlight"><div class="num">03 / 04</div><div><div class="symbol">♪</div><h3>演员现场表演<br />歌手献唱</h3><p>《时代》演员与嘉宾带来近距离演出。</p></div></article>
+        <article class="highlight"><div class="num">04 / 04</div><div><div class="symbol">♥</div><h3>现场司仪<br />点名鸣谢</h3><p>为你和你的团队留下专属回忆。</p></div></article>
+      </div></div></section>
+
+      <section class="terms" id="terms"><div class="section"><div class="section-kicker">PART 03 · KEY TERMS</div><h2>购票前，请先掌握这些重点</h2><p class="lead">完整条款以主办方最终公布内容为准；以下为影响出席安排的重要事项。</p><div class="term-grid">
+        <article class="term"><div class="term-head"><div class="term-icon">↺</div><div><h3>1. 购买与退换政策</h3><span class="term-title-en">PURCHASE, CANCELLATION &amp; REFUND</span></div></div><ul><li>本票券一经售出，概不退换、不可取消，亦不可兑换成现金或抵扣其他消费。<span class="en">All vouchers sold are final. They are non-refundable, non-cancellable, non-exchangeable for cash, and cannot be used to offset other purchases.</span></li><li>丰收宴日期一经选定并完成付款后，恕不接受任何理由之日期更改。<span class="en">Once the feast date is selected and payment is completed, no date changes will be accepted for any reason.</span></li><li>若因个人或公司行程变动导致无法出席，或活动当天迟到／缺席，均视为自动放弃权益，恕不退款或补发。<span class="en">Non-attendance due to personal or company schedule changes, lateness, or absence on the event day will be treated as a forfeiture of all entitlements. No refund or replacement will be provided.</span></li></ul></article>
+        <article class="term"><div class="term-head"><div class="term-icon">✓</div><div><h3>2. 核销与转售限制</h3><span class="term-title-en">REDEMPTION &amp; RESALE RESTRICTIONS</span></div></div><ul><li>本产品为电子票券／订单核销制，不会寄送实体票券。成功下单后，主办方客服将通过 WhatsApp 核对资料并安排入场凭证；下单时请填写正确联系方式。<span class="en">This is an electronic voucher / order-redemption product; no physical ticket will be mailed. After a successful order, the organiser’s customer service team will verify your details via WhatsApp and arrange admission credentials. Please provide accurate contact information when ordering.</span></li><li>严禁私下转售、转让或商业炒作。经非官方授权渠道购买的票券可被作废，主办方有权拒绝持票人入场，且不承担法律或赔偿责任。<span class="en">Private resale, transfer, or commercial speculation is strictly prohibited. Tickets obtained through unauthorised channels may be voided, and the organiser may refuse entry without legal or compensation liability.</span></li></ul></article>
+        <article class="term"><div class="term-head"><div class="term-icon">▦</div><div><h3>3. 座位安排</h3><span class="term-title-en">SEATING ARRANGEMENTS</span></div></div><ul><li>晚宴桌位采用“先买先得”原则，主办方将依照成功付款的订单先后顺序统一编排。<span class="en">Banquet tables are assigned on a first-paid, first-served basis according to the order of successful payment.</span></li><li>电影座位将由主办方统一平均分配，恕不接受指定排数或挑座要求；电影票会于当天现场派发。<span class="en">Cinema seats will be allocated fairly by the organiser. Specific rows or seats cannot be requested; movie tickets will be distributed on-site on the event day.</span></li><li>如有特殊座位需求，请提前向主办方提出；最终安排以主办方确认为准。主办方亦保留因现场实际需要调整座位的权利。<span class="en">Please raise special seating requests in advance. Final arrangements are subject to the organiser’s confirmation, who also reserves the right to adjust seating when operationally necessary.</span></li></ul></article>
+        <article class="term"><div class="term-head"><div class="term-icon">♨</div><div><h3>4. 餐饮、人数与额外费用</h3><span class="term-title-en">DINING, GUEST COUNT &amp; EXTRA CHARGES</span></div></div><ul><li>本晚宴为 Non-Halal（非清真）餐点；如有素食者，需提前向主办方告知并确认人数。<span class="en">This banquet serves Non-Halal food. Vegetarian requirements and the number of vegetarian guests must be informed and confirmed with the organiser in advance.</span></li><li>现场会提供茶、水；茶水以外的饮料需自费。<span class="en">Tea and water will be provided. All other beverages are chargeable.</span></li><li>除啤酒外，贵宾可自行携带其他酒精类饮品入场，且免收开瓶费；餐厅现场亦有售卖各类酒精饮品，费用需现场另付。<span class="en">Except for beer, guests may bring other alcoholic beverages with no corkage charge. Alcoholic drinks are also available for purchase at the restaurant and must be paid for on-site.</span></li><li>每桌标准配置为 10 位成人，儿童亦占一位名额及一张戏票；额外加位、加菜或单点酒水／饮料的费用，须于现场另行支付。<span class="en">Each table is set for 10 adults. Children also occupy one seat and one movie ticket. Fees for additional seats, dishes, or individual drinks must be paid on-site.</span></li></ul></article>
+        <article class="term wide"><div class="term-head"><div class="term-icon">i</div><div><h3>5. 其他说明</h3><span class="term-title-en">OTHER IMPORTANT INFORMATION</span></div></div><ul><li>买家须遵守餐厅、电影院及活动场地的相关规则。<span class="en">Buyers must comply with all rules and regulations of the restaurant, cinema, and event venue.</span></li><li>本活动包含之贺岁电影为抢先特映场次；观影期间严禁录音、录像及摄屏，请遵守影院规定。<span class="en">The included Lunar New Year movie is an advance screening. Audio recording, video recording, and screen capture are strictly prohibited during the screening. Please observe cinema rules.</span></li><li>电影戏票仅限购买时所选定的日期及场次使用，逾期作废，恕不补发或退款。<span class="en">Movie tickets are valid only for the purchased date and session. Expired tickets are void and will not be reissued or refunded.</span></li><li>主办方保留因实际运营、场地安排或其他合理原因，对活动流程及相关安排作出调整的权利。<span class="en">The organiser reserves the right to adjust the event programme and related arrangements due to operational needs, venue arrangements, or other reasonable circumstances.</span></li><li>如遇不可抗力因素（如天气、影院排片临时变动或政府政策调整），主办方保留更改活动细节、场地或日期之权利，并享有最终解释权。<span class="en">In the event of force majeure, including weather, last-minute cinema schedule changes, or government policy adjustments, the organiser reserves the right to change event details, venue, or date and retains final interpretation rights.</span></li></ul><p class="note">温馨提醒：请确认出席人数与饮食需求后再完成付款，让主办方为你安排最合适的席位与餐点。<span class="en">Friendly reminder: Please confirm your guest count and dietary requirements before payment, so the organiser can arrange the most suitable seating and meal service.</span></p></article>
+      </div></div></section>
+    </main>
+    <footer class="footer">JU Banquet &amp; Restaurant 聚苑酒家 · IOI City Mall<br />《聚苑・时代》庆团圆贺岁丰收宴</footer>
+  </body>
+</html>
