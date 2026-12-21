@@ -77,7 +77,7 @@
       .feast-menu { background:#f7ecd5; }
       .menu-layout { display:grid; grid-template-columns:minmax(0, .8fr) minmax(0, 1.2fr); gap:32px; align-items:start; margin-top:34px; }
       .menu-photo { display:block; width:100%; height:auto; }
-      .menu-photo { border:6px solid #f9f0dd; box-shadow:0 12px 30px rgba(75,30,16,.15); }
+      .menu-photo { align-self:center; width:92%; max-width:420px; margin:auto; border:6px solid #f9f0dd; box-shadow:0 12px 30px rgba(75,30,16,.15); }
       .menu-readable { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; margin:0; padding:12px 24px; background:#fff8ea; border:1px solid #dbc496; }
       .menu-readable li { list-style:none; min-width:0; padding:20px 0; border-bottom:1px solid #eadbc2; color:#84231c; font:700 18px/1.5 "Noto Serif SC",serif; }
       .menu-readable li:nth-last-child(-n+2) { border-bottom:0; }
@@ -88,6 +88,7 @@
       }
       @media (max-width:780px) {
         .menu-layout { grid-template-columns:1fr; gap:24px; }
+        .menu-photo { width:100%; max-width:none; }
         .menu-readable { grid-template-columns:1fr; gap:0; margin:0; padding:8px 20px; }
         .menu-readable li { padding:15px 0; font-size:18px; }
         .menu-readable li:nth-last-child(2) { border-bottom:1px solid #eadbc2; }
