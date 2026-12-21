@@ -74,6 +74,17 @@
       .time-step h3 { margin-top:19px; color:#ffe6a8; font:700 19px "Noto Serif SC",serif; }
       .time-step p { margin-top:7px; color:#dec4a1; font-size:14px; line-height:1.6; }
       .highlights { background:#ead4a7; }
+      .feast-menu { background:#f7ecd5; }
+      .menu-photo, .menu-art { display:block; width:100%; height:auto; }
+      .menu-photo { margin-top:34px; border:6px solid #f9f0dd; box-shadow:0 12px 30px rgba(75,30,16,.15); }
+      .menu-art { margin-top:24px; border:1px solid #dbc496; }
+      .menu-readable { display:none; }
+      @media (max-width:780px) {
+        .menu-readable { display:grid; grid-template-columns:1fr; gap:0; margin-top:24px; padding:8px 20px; background:#fff8ea; border:1px solid #dbc496; }
+        .menu-readable li { list-style:none; padding:15px 0; border-bottom:1px solid #eadbc2; color:#84231c; font:700 18px/1.5 "Noto Serif SC",serif; }
+        .menu-readable li:last-child { border-bottom:0; }
+        .menu-readable span { display:block; margin-top:4px; color:#6f5645; font:400 13px/1.5 "Noto Sans SC",sans-serif; }
+      }
       .highlight-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:45px; }
       .highlight { min-height:230px; padding:24px; border:1px solid rgba(92,40,20,.4); background:#f9efd9; display:flex; flex-direction:column; justify-content:space-between; box-shadow:5px 5px 0 #b88445; }
       .highlight .num { color:var(--red2); font:500 12px "DM Mono",monospace; }
@@ -130,6 +141,22 @@
         <article class="time-step"><div class="time">21:00</div><h3>移步影厅</h3><p>晚宴结束后，请自行前往指定影厅。</p></article>
         <article class="time-step"><div class="time">21:40</div><h3>电影开场</h3><p>《时代》贺岁电影抢先特映准时放映。</p></article>
       </div></div></section>
+
+      <section class="feast-menu" aria-labelledby="feast-menu-title"><div class="section">
+        <div class="section-kicker">LUNAR NEW YEAR HARVEST FEAST</div><h2 id="feast-menu-title">聚苑贺岁丰收宴菜单</h2>
+        <img class="menu-photo" src="feast-dishes.jpg" alt="聚苑贺岁丰收宴菜品合照" loading="lazy" />
+        <img class="menu-art" src="feast-menu.jpg" alt="聚苑贺岁丰收宴中英文菜单" loading="lazy" />
+        <ul class="menu-readable" aria-label="丰收宴菜单">
+          <li>聚苑生果招牌銀針魚撈生<span>Signature Silver Fish with Fruits Yee Sang</span></li>
+          <li>青橄欖花膠清燉雞豆花湯<span>Double-boiled Minced Chicken Soup with Green Olive &amp; Fish Maw</span></li>
+          <li>八寶大發蠔士巧手國寶鴨<span>Aromatics Eight Treasures Duck in Classic Style</span></li>
+          <li>荷塘古法蒸筍殼魚<span>Steamed Marble Goby with Lotus Leaf in Traditional Style</span></li>
+          <li>蔥油頭抽皇煎督亞冷生蝦<span>Pan-seared Fresh King Prawns with Superior Soy Sauce and Scallion Oil</span></li>
+          <li>香港鵝肝雙腸香芋臘味飯<span>Steamed Rice with Hong Kong Cured Meat and Yam</span></li>
+          <li>冰鎮彩虹雪燕醒獅匯<span>Chilled Rainbow Bird's Nest with "Chinese Stone Lion" Pudding</span></li>
+          <li>芝麻煎堆花生年糕球<span>Crispy Sesame Ball</span></li>
+        </ul>
+      </div></section>
 
       <section class="highlights"><div class="section"><div class="section-kicker">PART 02 · THE HIGHLIGHTS</div><h2>晚宴亮点</h2><p class="lead">不只是吃一顿饭，而是为新年好好聚一次。</p><div class="highlight-grid">
         <article class="highlight"><div class="num">01 / 04</div><div><div class="symbol">✦</div><h3>有奖游戏<br />幸运抽奖</h3><p>总值 RM8,888，惊喜贯穿整晚。</p></div></article>
